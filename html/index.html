@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crises Decision Simulation</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/fontawesome.css" integrity="sha512-cOd3Jjo4vXG7cyt5/gEQgxwL6c7THvNQxSZphogpsFKsnbgeqEWa7Xsyf7zvDMpdmDAhiUUJGQPc5R3pocvnBQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">C</span>
+            CrisesCraft
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#categories">Categories</a>
+        </nav>
+        <a href="#categories" class="nav-btn">Get Started</a>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tag">REAL-LIFE DECISION SIMULATION</span>
+            <h1>
+                Think Fast.
+                <span>DECIDE Smart.</span><br>
+                Stay Prepared.
+            </h1>
+            <p>Experiance real-world crises situation.
+                Make critical decision, understand their consequences,
+                and develop the confidence to handle unexpected challenges.
+            </p>
+            <div class="hero-button">
+                <a href="#categories" class="primary-btn" id="start-simulation-btn">
+                    Start Simulation ->
+                </a>
+                <a href="#about" class="secondary-btn">
+                    Explore Platform
+                </a>
+
+            </div>
+            <div class="hero-stats" style="display:flex;justify-content: flex-start;gap:40px;padding-top: 50px;">
+                <div>
+                    <h3>05</h3>
+                    <p>Crises Categories</p>
+                </div>
+                <div>
+                    <h3>Real</h3>
+                    <p>Life Scenarios</p>
+                </div>
+                <div>
+                    <h3>100%</h3>
+                    <p>Interactive Learning</p>
+                </div>
+
+            </div>
+
+        </div>
+        <div class="hero-visual">
+            <div class="visual-card">
+                <div class="visual-header">
+                    <span class="status-dot">LIVE SIMULATION</span>
+                    <span class="live">Active</span>
+
+                </div>
+                <div class="visual-content">
+                    <span class="warning-icon" style="display:flex;justify-content: center;align-items: center;">!</span>
+                    <h2>Critical Situation Detected</h2>
+                    <p>An unexpected crises requires you immediate attention</p>
+                    <div class="progress-label">
+                        <span>Decision readiness</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div></div>
+                    </div>
+                    <div class="visual-footer">
+                        <span>ASSESS</span>
+                        <span>DECIDE</span>
+                        <span>RESPOND</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+           
+
+        </div>
+    </section>
+    <section class="about" id="about">
+        <span class="section-tag">WHY CRISESCRAFT?</span>
+        <h2>Prepare for the Unexpected</h2>
+        <p>Real-life situation don't come with instructions.
+            Crisiscraft helps you practice decision-making through
+            interactive scenarios and meaningful feedback.
+        </p>
+    </section>
+
+    <section class="categories" id="categories">
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">CHOOSE YOUR CHALLENGE</span>
+                <h2>Explore Crises Categories</h2>
+            </div>
+            <p>Select a category and test your decision-making skills.</p>
+
+        </div>
+        <div class="category-grid">
+            <div class="category-card cybersecurity-card">
+                <span class="category-icon"> &#128737</span>
+                <h3>Cybersecurity</h3>
+                <p>Identify online threats, phishing attacks and digital risks.</p>
+                <a href="#categories">Explore Challenge -></a>
+
+            </div>
+            <div class="category-card roadSafety-card">
+                <span class="category-icon">&#128663</i></span>
+                <h3>Road Safety</h3>
+                <p>Handle accidents, vehicle breakdown and traffic emergencies.</p>
+                <a href="#categories">Explore Challenge -></a>
+
+            </div>
+            <div class="category-card Workplace-card">
+                <span class="category-icon">&#x1F3E2</span>
+                <h3>Workplace</h3>
+                <p>Respond to workplace accidents, fire and unexpected failures.</p>
+                <a href="#categories">Explore Challenge -></a>
+
+            </div>
+            <div class="category-card Personal-card">
+                <span class="category-icon ">&#128100</span>
+                <h3>Personal</h3>
+                <p>Make smart decisions during everyday unexcepted situations.</p>
+                <a href="#categories">Explore Challenge -></a>
+
+            </div>
+            <div class="category-card EmergencyResponse-card">
+                <span class="category-icon">&#x1F6A6</span>
+                <h3>Emergency Response</h3>
+                <p>Understand emergency situation and appropriate responses.</p>
+                <a href="#categories">Explore Challenge -></a>
+
+            </div>
+
+
+        </div>
+        <p id="selection-message" aria-live="polite">
+            Select a category to begin your challenge.
+        </p>
+
+    </section>
+    <section id="simulation-screen" class="simulation-screen hidden">
+        <div class="simulation-container">
+            <div class="simulation-header">
+                <div>
+                    <span class="section-tag">ACTIVE SIMULATION</span>
+                    <h2 id="simulation-category">Cybersecurity</h2>
+                </div>
+                <div class="scenario-progress">
+                    <span>SCENARIO</span>
+                    <h3 id="scenario-counter">01 / 02</h3>
+                </div>
+                
+                <div class="score-display">
+                    <span>YOUR SCORE</span>
+                    <h3 id="score">0</h3>
+                </div>
+            </div>
+           <div class="simulation-layout">
+            <aside class="scenario-sidebar">
+                <h3>SCENARIO LIST</h3>
+                <div id="scenario-navigation">
+
+                </div>
+            </aside>
+            <div class="simulation-main">
+                <div class="scenario-content">
+                    <span class="scenario-label">REAL-LIFE SITUATION</span>
+                    <h1 id="scenario-title">Suspicious Bank Email</h1>
+                    <p id="scenario-description">Scenario description will appear here.</p>
+                </div>
+                <div class="decision-section">
+                    <h2 id="scenario-question">What would you do?</h2>
+                    <div class="decision-options" id="decision-options"></div>
+                    <button type="button" id="submit-decision">Submit Decision -></button>
+                    <div id="decision-feedback"></div>
+                </div>
+            </div>
+           </div>
+            
+        </div>
+    </section>
+    <footer>
+        <h3>CrisisCraft</h3>
+        <p>Think Smart. Act Fast. Stay Prepared.</p>
+        <p class="copyright">2026 CrisisCraft. All Rights Reserved.</p>
+    </footer>
+    <script src="../js/scenarios.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>
